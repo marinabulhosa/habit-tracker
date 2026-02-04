@@ -1,0 +1,21 @@
+.habit-item {
+  margin-bottom: 12px;
+}
+
+.habit-item label {
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.habit-item label.checked {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.habit-item input {
+  margin-right: 8px;
+}
+
+#progressBar {
+  transition: width 0.4s ease, background 0.4s ease;
+}
